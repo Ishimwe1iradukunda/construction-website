@@ -1,0 +1,227 @@
+{
+  "users": [
+    {
+      "id": "user_aa615393554847",
+      "name": "BuildMax Supplies",
+      "email": "seller@buildmax.com",
+      "role": "SELLER",
+      "companyName": "BuildMax Supplies LLC",
+      "phone": "+1-555-0101",
+      "sellerProfileId": "seller_profile_ddc3dbff9c504c",
+      "addresses": [
+        {
+          "id": "addr_99bc2563db154a",
+          "label": "Main Yard",
+          "contactName": "Dispatch Desk",
+          "line1": "480 Industrial Park Rd",
+          "line2": null,
+          "city": "Houston",
+          "state": "TX",
+          "postalCode": "77001"
+        }
+      ],
+      "passwordHash": "$2b$10$j1eNCySoqnlAo6q61P3SKeqV2QJ7Air27JgHr7a0kL1ihWD/jZxgC"
+    },
+    {
+      "id": "user_bf285e3bf37b40",
+      "name": "Atlas Contractors",
+      "email": "buyer@atlascontractors.com",
+      "role": "BUYER",
+      "companyName": "Atlas Contractors Inc.",
+      "phone": "+1-555-0199",
+      "addresses": [
+        {
+          "id": "addr_5d0105f5a25346",
+          "label": "HQ Site",
+          "contactName": "Site Manager",
+          "line1": "209 Riverstone Ave",
+          "line2": null,
+          "city": "Austin",
+          "state": "TX",
+          "postalCode": "73301"
+        },
+        {
+          "id": "addr_135271c9d4a547",
+          "label": "Warehouse",
+          "contactName": "Procurement Team",
+          "line1": "88 Logistics Blvd",
+          "line2": null,
+          "city": "Round Rock",
+          "state": "TX",
+          "postalCode": "78664"
+        }
+      ],
+      "passwordHash": "$2b$10$j1eNCySoqnlAo6q61P3SKeqV2QJ7Air27JgHr7a0kL1ihWD/jZxgC"
+    },
+    {
+      "id": "user_74be1e86813045",
+      "name": "iradukunda ishimwe emmanuel",
+      "email": "iradukundaishimwe123@gmail.com",
+      "passwordHash": "$2b$10$Uf6vIku8oUKnxtbj/X2W5.hP3To3O4V4wBnCx2vkUP43tzWXHrE/W",
+      "role": "BUYER",
+      "companyName": "gilu",
+      "phone": "0790644228",
+      "addresses": [
+        {
+          "id": "addr_299495bbfa2945",
+          "label": "Primary Site",
+          "contactName": "iradukunda ishimwe emmanuel",
+          "line1": "kk304ave",
+          "line2": null,
+          "city": "kigali",
+          "state": "kigali",
+          "postalCode": "00000"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_ccd6c6578a8942",
+      "name": "Cement & Concrete",
+      "slug": "cement-concrete"
+    },
+    {
+      "id": "cat_61af2d4cb1cd44",
+      "name": "Steel & Reinforcement",
+      "slug": "steel-reinforcement"
+    },
+    {
+      "id": "cat_0cfe25f87ff54f",
+      "name": "Aggregates",
+      "slug": "aggregates"
+    },
+    {
+      "id": "cat_255900d957d449",
+      "name": "Electrical",
+      "slug": "electrical"
+    },
+    {
+      "id": "cat_93e1a95713594f",
+      "name": "Plumbing",
+      "slug": "plumbing"
+    },
+    {
+      "id": "cat_b8722d290b154c",
+      "name": "Finishes",
+      "slug": "finishes"
+    }
+  ],
+  "sellerProfiles": [
+    {
+      "id": "seller_profile_ddc3dbff9c504c",
+      "userId": "user_aa615393554847",
+      "tradeName": "BuildMax Materials",
+      "minimumDeliveryAmount": 500,
+      "serviceRadiusKm": 120,
+      "averageLeadTimeDays": 2
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_d1e201c9653442",
+      "sellerProfileId": "seller_profile_ddc3dbff9c504c",
+      "sellerUserId": "user_aa615393554847",
+      "categoryId": "cat_ccd6c6578a8942",
+      "title": "Portland Cement Type I 50kg",
+      "slug": "portland-cement-type-i-50kg",
+      "description": "High-strength general-purpose cement, ideal for structural and masonry works.",
+      "unit": "BAG",
+      "unitPrice": 9.8,
+      "stockQuantity": 4500,
+      "minOrderQuantity": 20,
+      "imageUrl": "https://images.unsplash.com/photo-1590247813693-5541d1c609fd?w=1200&q=80",
+      "supportsNegotiation": false,
+      "fulfillmentMethods": [
+        "DELIVERY",
+        "PICKUP",
+        "EXPRESS_DELIVERY"
+      ],
+      "createdAt": "2026-02-18T13:21:18.777Z"
+    },
+    {
+      "id": "prod_7065edc9e4cf42",
+      "sellerProfileId": "seller_profile_ddc3dbff9c504c",
+      "sellerUserId": "user_aa615393554847",
+      "categoryId": "cat_61af2d4cb1cd44",
+      "title": "Rebar Grade 60 - 12mm",
+      "slug": "rebar-grade-60-12mm",
+      "description": "Corrosion-resistant steel rebar, sold by ton with traceable mill certifications.",
+      "unit": "TON",
+      "unitPrice": 720,
+      "stockQuantity": 140,
+      "minOrderQuantity": 1,
+      "imageUrl": "https://images.unsplash.com/photo-1590502593747-42a996133562?w=1200&q=80",
+      "supportsNegotiation": false,
+      "fulfillmentMethods": [
+        "DELIVERY",
+        "SITE_DROPOFF"
+      ],
+      "createdAt": "2026-02-18T13:21:18.777Z"
+    },
+    {
+      "id": "prod_d1c265c28cfc4d",
+      "sellerProfileId": "seller_profile_ddc3dbff9c504c",
+      "sellerUserId": "user_aa615393554847",
+      "categoryId": "cat_0cfe25f87ff54f",
+      "title": "Washed River Sand",
+      "slug": "washed-river-sand",
+      "description": "Clean, washed river sand suitable for concrete mixes and plastering.",
+      "unit": "M3",
+      "unitPrice": 44,
+      "stockQuantity": 520,
+      "minOrderQuantity": 5,
+      "imageUrl": "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=1200&q=80",
+      "supportsNegotiation": false,
+      "fulfillmentMethods": [
+        "DELIVERY",
+        "SITE_DROPOFF"
+      ],
+      "createdAt": "2026-02-18T13:21:18.777Z"
+    },
+    {
+      "id": "prod_38e2da83f69742",
+      "sellerProfileId": "seller_profile_ddc3dbff9c504c",
+      "sellerUserId": "user_aa615393554847",
+      "categoryId": "cat_255900d957d449",
+      "title": "Copper Cable 2.5mm (100m Roll)",
+      "slug": "copper-cable-2-5mm-roll",
+      "description": "Flame-retardant copper cable for residential and commercial electrical works.",
+      "unit": "ROLL",
+      "unitPrice": 86,
+      "stockQuantity": 320,
+      "minOrderQuantity": 2,
+      "imageUrl": "https://images.unsplash.com/photo-1611270634834-6e4f4f3b9d9f?w=1200&q=80",
+      "supportsNegotiation": false,
+      "fulfillmentMethods": [
+        "DELIVERY",
+        "PICKUP"
+      ],
+      "createdAt": "2026-02-18T13:21:18.777Z"
+    }
+  ],
+  "carts": [
+    {
+      "id": "cart_34f270db8aae4e",
+      "userId": "user_bf285e3bf37b40",
+      "items": []
+    },
+    {
+      "id": "cart_9c80a61f9d7c42",
+      "userId": "user_aa615393554847",
+      "items": [
+        {
+          "id": "cart_item_5906a35d844f4e",
+          "productId": "prod_7065edc9e4cf42",
+          "quantity": 12
+        }
+      ]
+    },
+    {
+      "id": "cart_6ec9f6b3077a45",
+      "userId": "user_74be1e86813045",
+      "items": []
+    }
+  ],
+  "orders": []
+}
